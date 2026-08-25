@@ -4,10 +4,6 @@ API REST em **Node.js + Express** para gerenciamento de tarefas e projetos, com
 autenticação JWT, arquitetura em camadas e implementações próprias de algoritmos
 e estruturas de dados aplicadas a funcionalidades reais da API.
 
-Projeto criado como portfólio para vagas de **Desenvolvedor(a) Node.js Júnior**,
-cobrindo na prática os requisitos técnicos mais comuns desse tipo de vaga:
-JavaScript/Node.js, construção de APIs, lógica server-side, algoritmos e
-estruturas de dados, e uso de Git/GitHub.
 
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
