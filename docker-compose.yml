@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: taskflow-api
+    ports:
+      - '3000:3000'
+    environment:
+      - PORT=3000
+      - NODE_ENV=development
+      - JWT_SECRET=troque_este_valor_por_um_segredo_forte
+      - JWT_EXPIRES_IN=1d
+    restart: unless-stopped
