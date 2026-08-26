@@ -35,8 +35,7 @@ O **TaskFlow** é uma API para criar contas, autenticar usuários e gerenciar
 Cada usuário só enxerga seus próprios dados.
 
 Além do CRUD básico, o projeto foi pensado para demonstrar fundamentos de
-**algoritmos e estruturas de dados** (frequentemente cobrados em entrevistas
-júnior) implementados **do zero** e usados em funcionalidades reais, não como
+**algoritmos e estruturas de dados** implementados **do zero** e usados em funcionalidades reais, não como
 exercício isolado:
 
 - 🔺 **Fila de prioridade (min-heap)** para ordenar tarefas por prioridade
