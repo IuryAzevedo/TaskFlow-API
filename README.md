@@ -9,6 +9,8 @@ e estruturas de dados aplicadas a funcionalidades reais da API.
 [![Node](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+![Demonstração: cadastro com JWT, criação de tarefas, ordenação por prioridade (Min-Heap) e por data (Merge Sort), busca binária por título e histórico de alterações em lista encadeada](docs/demo.gif)
+
 ---
 
 ## Índice
